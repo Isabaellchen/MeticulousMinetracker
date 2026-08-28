@@ -15,7 +15,7 @@
 		<dagger.version>2.22.1</dagger.version>
 		<jetbrains.annotations.version>17.0.0</jetbrains.annotations.version>
 		<hikaricp.version>3.3.1</hikaricp.version>
-		<mariadb.client.version>2.4.0</mariadb.client.version>
+		<mariadb.client.version>2.7.14</mariadb.client.version>
 		<hibernate.version>5.4.2.Final</hibernate.version>
 
 		<maven.plugin.compiler.version>3.6.1</maven.plugin.compiler.version>
